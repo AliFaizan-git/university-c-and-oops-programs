@@ -1,0 +1,27 @@
+#include <iostream>
+#include<string>
+#include <fstream>
+using namespace std;
+// creating a globle variable
+string stData, newData;
+void copyFunction(string data){
+         newData=data;
+}
+int main() {
+     string sourceFile, destinationFile;
+    cout<<"ENTER THE NAME OF SOURCE FILE: ";
+    cin>>sourceFile;
+    cout<<"\n ENTER THE NAME OF DESTINATION FILE: ";
+    cin>>destinationFile;
+    ifstream copy(sourceFile);
+    ofstream paste(destinationFile);
+    
+   while( getline(copy,stData)){
+    copyFunction(stData);
+   paste << newData<<endl;
+   }
+    
+copy.close();
+paste.close();
+return 0;
+}

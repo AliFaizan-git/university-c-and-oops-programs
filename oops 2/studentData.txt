@@ -1,0 +1,7 @@
+ROLL    NAME         GRADE   MARKS
+101     ALI FAIZAN    A       94
+102     AHMAD         A       91
+103     ISRAR         A+      95
+104     FAIZAN        B       82
+105     NOFEL         A+      96
+106     HIZAIFA       A+      95

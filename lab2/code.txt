@@ -1,0 +1,2 @@
+g++ -o lab2 main.cpp Class.cpp book.cpp library.cpp
+If it succeeds, you'll get lab2.exe. Test it with ./lab2 or lab2
